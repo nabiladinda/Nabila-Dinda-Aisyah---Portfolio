@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI/UX Designer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">Nabila's <span class="neon-text">Design</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link">Home</a></li>
+                    <li><a href="#projects" class="nav-link">Work</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero section">
+            <div class="container hero-content">
+                <p class="hero-subtitle">Hi, I'm Nabila Dinda Aisyah</p>
+                <h1 class="hero-title">A Passionate <br><span class="neon-text">UI/UX Designer</span></h1>
+                <p class="hero-desc">Based in Jambi, Indonesia with a background in Information Systems.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary glow-effect">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section-title">Selected <span class="neon-text">Projects</span></h2>
+                <div class="projects-grid">
+                    
+                    <article class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/cerpenku_cover.webp" alt="CerpenKu" class="img-placeholder">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Final Project</span>
+                            <h3 class="project-title">CerpenKu</h3>
+                            <a href="project-detail.html#cerpenku" class="project-link">View Case Study &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/agunaedu_cover.webp" alt="Aguna Edu" class="img-placeholder">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Best Massive Project</span>
+                            <h3 class="project-title">Aguna Edu</h3>
+                            <a href="project-detail.html#agunaedu" class="project-link">View Case Study &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/minetor.png" alt="Minetor" class="img-placeholder">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Internship Project</span>
+                            <h3 class="project-title">Minetor</h3>
+                            <a href="project-detail.html#minetor" class="project-link">View Case Study &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/noorkids_cover.webp" alt="Noorkidz" class="img-placeholder">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">1st Place MTQM 2025</span>
+                            <h3 class="project-title">Noorkidz</h3>
+                            <a href="project-detail.html#noorkids" class="project-link">View Case Study &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/ruangislam.png" alt="Ruang Islam" class="img-placeholder">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Runner Up MTQM UJA 2023</span>
+                            <h3 class="project-title">Ruang Islam</h3>
+                            <a href="project-detail.html#ruangislam" class="project-link">View Case Study &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/kemenka.png" alt="Kemenka" class="img-placeholder">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Runner Up Web Design 2022</span>
+                            <h3 class="project-title">Kemenka</h3>
+                            <a href="project-detail.html#kemenka" class="project-link">View Case Study &rarr;</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title">Get in <span class="neon-text">Touch</span></h2>
+                <p class="contact-desc">Have a project in mind or just want to say hi? Feel free to reach out.</p>
+                <a href="mailto:nabiladinda912@gmail.com" class="btn btn-primary glow-effect">nabiladinda912@gmail.com</a>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/nabiladinda-aisyah/" target="_blank" class="social-link">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Nabila's Design. Crafted with <span class="neon-text">&hearts;</span></p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple mobile menu toggle logic
+        document.querySelector('.mobile-menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
